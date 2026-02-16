@@ -1,0 +1,66 @@
+tax_year: 2025
+currency: CAD
+
+ontario:
+  basic_personal_amount: 12399
+  credit_rate: 0.0505
+  brackets:
+    - upto: 52886
+      rate: 0.0505
+    - upto: 105775
+      rate: 0.0915
+    - upto: 150000
+      rate: 0.1116
+    - upto: 220000
+      rate: 0.1216
+    - rate: 0.1316
+
+  surtax:
+    first_threshold: 5710
+    first_rate: 0.20
+    second_threshold: 7307
+    second_rate: 0.36
+
+  health_premium:
+    brackets:
+      - upto: 20000
+        flat: 0
+      - upto: 25000
+        over: 20000
+        base: 0
+        rate: 0.06
+        max_for_bracket: 300
+      - upto: 36000
+        flat: 300
+      - upto: 38500
+        over: 36000
+        base: 300
+        rate: 0.06
+        max_for_bracket: 450
+      - upto: 48000
+        flat: 450
+      - upto: 48600
+        over: 48000
+        base: 450
+        rate: 0.25
+        max_for_bracket: 600
+      - upto: 72000
+        flat: 600
+      - upto: 72600
+        over: 72000
+        base: 600
+        rate: 0.25
+        max_for_bracket: 750
+      - upto: 200000
+        flat: 750
+      - upto: 200600
+        over: 200000
+        base: 750
+        rate: 0.25
+        max_for_bracket: 900
+      - flat: 900
+
+credits:
+  cpp_contributions: true
+  ei_premiums: true
+  basic_personal: true

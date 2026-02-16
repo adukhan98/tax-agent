@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+.claude/
+
+# Env files
+.env
+.env.*
+!.env.example
+frontend/.env.local
+
+# Node / Next.js
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+out/
+
+# Python
+.venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pip-log.txt

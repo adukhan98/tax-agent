@@ -1,0 +1,82 @@
+tax_year: 2025
+currency: CAD
+
+federal:
+  basic_personal_amount: 16129
+  credit_rate: 0.15
+  brackets:
+    - upto: 57375
+      rate: 0.15
+    - upto: 114750
+      rate: 0.205
+    - upto: 177882
+      rate: 0.26
+    - upto: 253414
+      rate: 0.29
+    - rate: 0.33
+
+cpp:
+  base_exemption: 3500
+  self_employed_rate: 0.119
+  max_self_employed_contribution: 8068.0
+
+cpp2:
+  lower_bound: 71300
+  upper_bound: 81200
+  employee_rate: 0.04
+  self_employed_rate: 0.08
+  max_employee_contribution: 396.0
+  max_self_employed_contribution: 792.0
+
+ei:
+  employee_rate: 0.0166
+  max_insurable_earnings: 65700
+  max_employee_premium: 1090.62
+
+rrsp:
+  max_deduction_percent_of_earned_income: 0.18
+  annual_limit: 32490
+
+self_employment:
+  eligible_expense_categories:
+    - advertising
+    - insurance
+    - interest
+    - maintenance
+    - office
+    - professional_fees
+    - rent
+    - salaries
+    - supplies
+    - travel
+    - utilities
+    - software
+    - subscriptions
+    - internet
+    - phone
+    - home_office
+    - meals_entertainment
+  expense_rules:
+    meals_entertainment:
+      deductible_fraction: 0.5
+  default_deductible_fraction: 1.0
+
+home_office:
+  simplified:
+    per_day_rate: 2.0
+    max_amount: 500.0
+  detailed:
+    allowed_categories:
+      - electricity
+      - heat
+      - water
+      - maintenance
+      - rent
+      - internet
+      - property_tax
+      - home_insurance
+
+non_refundable_credits:
+  basic_personal: true
+  cpp_contributions: true
+  ei_premiums: true
